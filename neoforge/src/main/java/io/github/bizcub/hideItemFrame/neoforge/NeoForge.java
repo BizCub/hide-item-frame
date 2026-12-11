@@ -1,4 +1,4 @@
-package io.github.bizcub.hideItemFrame.platform;
+package io.github.bizcub.hideItemFrame.neoforge;
 
 import io.github.bizcub.hideItemFrame.Main;
 import io.github.bizcub.hideItemFrame.config.ConfigHelper;

@@ -1,4 +1,4 @@
-package io.github.bizcub.hideItemFrame.platform;
+package io.github.bizcub.hideItemFrame.fabric;
 
 import com.terraformersmc.modmenu.api.ConfigScreenFactory;
 import com.terraformersmc.modmenu.api.ModMenuApi;
