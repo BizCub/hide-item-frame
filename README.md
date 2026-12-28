@@ -1,20 +1,36 @@
-<a href='https://ko-fi.com/X8X71FI3YO' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://i.postimg.cc/SQ5ZLKg5/support-me-on-kofi-beige.png' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+## Hide Item Frame
 
-## Description
+Item frames automatically disappear when you place an item inside them and reappear when you take it out.
 
-A mod that hides frames if they contain an item. This solution allows you to improve the interior and see the frames when they are empty.
+Use them to hang tools on walls, display collectibles or decorate your builds without the wooden frame getting in the way.
 
 ![preview](https://cdn.modrinth.com/data/cached_images/c17170bbc8e2d4c8b0d1ddf1f9013b59cd5cf609.png)
 
 ## Usage
 
-To see all frames again, even those that contain an item, you can press the H button (default). The frame state is saved in the configuration file ```hide_item_frame.json```
+Press **H** to show all item frames. Press it again to hide frames containing items. You can change the key in the Controls menu.
 
 ## Configuration
 
-You can change the mod's settings in-game via the config screen.
+<!-- BEGIN: scl-optional -->
 
-Available options:
+[Simple Config Lib](https://modrinth.com/mod/simple-config-lib) is required for the in-game configuration screen and for creating and reading configuration files.
 
-- **Frame Visibility** - whether frames containing an item are hidden (can be toggled with the H key).
-- **Offset Item in Frame** - whether the item is pushed forward (offset) inside the frame.
+Without it, the mod uses default settings and ignores existing configuration files.
+
+<!-- END: scl-optional -->
+
+The **H** key works without Simple Config Lib, but your preference resets when you restart the game.
+
+- **Frame Invisibility** — Hides item frames containing items.
+- **Offset Item in Frame** — Adjusts the position of items when their frames are hidden.
+
+<!-- BEGIN: support -->
+
+## Support
+
+If you enjoy my projects, consider supporting their development!
+
+[![Support me on Ko-fi](https://i.postimg.cc/SQ5ZLKg5/support-me-on-kofi-beige.png)](https://ko-fi.com/X8X71FI3YO)
+
+<!-- END: support -->
